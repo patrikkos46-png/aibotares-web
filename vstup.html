@@ -255,8 +255,20 @@ em.s{font-family:var(--sans);font-style:normal;font-weight:800;letter-spacing:-.
 .card-f{background:#fff;border-radius:var(--r);padding:24px 26px;box-shadow:0 20px 50px -28px #4a2fe066;border:1px solid #ece8ff}
 .card-f h3{margin:0 0 6px;font:800 22px var(--sans);letter-spacing:-.03em}
 .card-f label{display:block;font:600 13px var(--sans);margin:12px 0 6px}.card-f .opt{font-weight:400;color:var(--mut)}
-.card-f input{width:100%;min-height:46px;border:1px solid var(--line);background:#faf9f6;color:var(--ink);border-radius:12px;padding:0 14px;font:16px var(--sans)}
-.card-f input:focus{outline:3px solid #6a46ff55;border-color:#6a46ff}
+.card-f input,.card-f select{width:100%;min-height:46px;border:1px solid var(--line);background:#faf9f6;color:var(--ink);border-radius:12px;padding:0 14px;font:16px var(--sans)}
+.card-f input:focus,.card-f select:focus{outline:3px solid #6a46ff55;border-color:#6a46ff}
+.password-field{position:relative}
+.password-field input{padding-right:48px}
+.pw-toggle{position:absolute;right:4px;top:50%;width:40px;height:40px;padding:0;border:0;border-radius:10px;background:transparent;color:var(--mut);display:grid;place-items:center;transform:translateY(-50%);cursor:pointer}
+.pw-toggle:hover{background:#f1eefc;color:#5a3fe0}
+.pw-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pw-toggle .pw-slash{display:none}.pw-toggle[aria-pressed=true] .pw-slash{display:block}
+.pw-help{margin:5px 0 0;color:var(--mut);font-size:12.5px;line-height:1.4}
+.phone-field{display:grid;grid-template-columns:116px minmax(0,1fr);gap:8px;min-width:0}
+.phone-field select,.phone-field input{min-width:0}
+.phone-field select{padding:0 8px;cursor:pointer;text-overflow:ellipsis}
+.phone-field optgroup{font:700 15px var(--sans);color:var(--ink)}
+.phone-field option{font:16px var(--sans);color:var(--ink);background:#fff}
 .card-f .btn{width:100%;margin-top:16px}
 .card-f.small{padding:20px 26px}
 .card-f .note{margin:10px 0 0;font-size:14px;color:#5a3fe0}
@@ -264,8 +276,9 @@ em.s{font-family:var(--sans);font-style:normal;font-weight:800;letter-spacing:-.
 @media (max-width:900px){.join{grid-template-columns:1fr}}
 
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
-@media (max-width:600px){.row2{grid-template-columns:1fr}}
-.stepbar{display:flex;gap:8px;margin-bottom:14px}.stepbar span{font:700 12px var(--sans);letter-spacing:.04em;padding:5px 11px;border-radius:999px;background:#f1eefc;color:#7a72a8}.stepbar span.on{background:var(--g);color:#fff}
+.row2>div{min-width:0}
+@media (max-width:900px){.row2{grid-template-columns:1fr}}
+.stepbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.stepbar span{font:700 12px var(--sans);letter-spacing:.04em;padding:5px 11px;border-radius:999px;background:#f1eefc;color:#7a72a8}.stepbar span.on{background:var(--g);color:#fff}
 .rules{list-style:none;padding:0;margin:12px 0 0;display:flex;flex-wrap:wrap;gap:6px}
 .rules li{font:600 12.5px var(--sans);padding:5px 10px;border-radius:999px;background:#f4f3ef;color:var(--mut)}
 .rules li::before{content:"○ "}.rules li.ok{background:#e9f8ef;color:#167a43}.rules li.ok::before{content:"✓ "}
@@ -280,6 +293,8 @@ footer .legal a{text-decoration:underline;text-underline-offset:2px}
 .card-f label.consent input{width:20px;min-height:20px;height:20px;flex:none;margin:1px 0 0;accent-color:#6a46ff}
 .err{margin:12px 0 0;color:#b4232f;font-weight:600;font-size:14px}
 .hint{margin:0 0 14px;color:var(--mut);font-size:14px}
+.note a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.next-step{color:#3f2caf!important;background:#f3f0ff;border-radius:10px;padding:8px 10px}
 .plan-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 @media (max-width:600px){.plan-grid{grid-template-columns:1fr}}
 .plan{position:relative;text-align:left;cursor:pointer;border:1.5px solid var(--line);background:#fff;border-radius:18px;padding:18px;font:inherit;color:var(--ink);display:grid;gap:6px;transition:border-color .2s,box-shadow .2s,transform .2s}
@@ -341,13 +356,14 @@ nav .btn.o{min-height:44px;padding:0 18px;border-color:#d9d2ff;background:#fff}
 
 /* narrow desktops: forms stack, no element may poke out of its card */
 .join,.card-f,.join-forms,.join-copy{min-width:0}
-@media (min-width:901px) and (max-width:1280px){.row2{grid-template-columns:1fr}.join{padding:28px}.plan-grid{grid-template-columns:1fr}}
+@media (min-width:901px) and (max-width:1280px){.join{padding:28px}.plan-grid{grid-template-columns:1fr}}
 @media (max-width:900px){.fight{width:auto;height:100svh}}
 @media (max-width:640px){
  nav{left:12px;right:12px;transform:none;max-width:none;justify-content:space-between}
  nav .brand{font-size:0;margin-right:0;gap:0}nav .brand img{width:30px;height:30px}
  nav .btn{padding:0 14px;font-size:14px;min-height:42px}
  .join{padding:20px 16px;margin:0 8px}.card-f{padding:20px 16px}
+ .phone-field{grid-template-columns:108px minmax(0,1fr)}
 }
 
 
@@ -552,12 +568,28 @@ nav .btn.o{min-height:44px;padding:0 18px;border-color:#d9d2ff;background:#fff}
     <div><label for="rk">Realitní kancelář</label><input id="rk" autocomplete="organization" required></div>
    </div>
    <div class="row2">
-    <div><label for="re">E-mail</label><input id="re" type="email" autocomplete="email" placeholder="vy@realitka.cz" required></div>
-    <div><label for="rt">Telefon</label><input id="rt" type="tel" autocomplete="tel" placeholder="+420 777 123 456" required></div>
+    <div>
+     <label for="rp">Heslo</label>
+     <div class="password-field">
+      <input id="rp" name="password" type="password" autocomplete="new-password" aria-describedby="rpHelp" required>
+      <button class="pw-toggle" type="button" data-toggle-password="rp" data-label-show="Zobrazit heslo" data-label-hide="Skrýt heslo" aria-label="Zobrazit heslo" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="3"/><path class="pw-slash" d="m4 4 16 16"/></svg></button>
+     </div>
+     <p class="pw-help" id="rpHelp">Aspoň 6 znaků, jedno velké písmeno, 2 číslice a 1 speciální znak (např. ! ? # @).</p>
+    </div>
+    <div>
+     <label for="rp2">Zopakovat heslo</label>
+     <div class="password-field">
+      <input id="rp2" name="passwordConfirm" type="password" autocomplete="new-password" required>
+      <button class="pw-toggle" type="button" data-toggle-password="rp2" data-label-show="Zobrazit zopakované heslo" data-label-hide="Skrýt zopakované heslo" aria-label="Zobrazit zopakované heslo" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="3"/><path class="pw-slash" d="m4 4 16 16"/></svg></button>
+     </div>
+    </div>
+   </div>
+   <div class="row2">
+    <div><label for="re">E-mail</label><input id="re" name="email" type="email" autocomplete="username email" placeholder="vy@realitka.cz" required></div>
+    <div><label for="rt">Telefon</label><div class="phone-field"><select id="cc" autocomplete="tel-country-code" aria-label="Předvolba země"><option value="+420" selected>🇨🇿 +420 Česko</option></select><input id="rt" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="777 123 456" required></div></div>
    </div>
    <div class="hp" aria-hidden="true"><label for="rw">Web</label><input id="rw" name="website" tabindex="-1" autocomplete="off"></div>
    <label class="consent"><input id="rc" type="checkbox" required> <span>Souhlasím se zpracováním údajů podle <a href="zasady-ochrany-osobnich-udaju.html" target="_blank" rel="noopener">zásad ochrany osobních údajů</a>, abychom vám mohli založit účet a ozvat se, a s <a href="obchodni-podminky.html" target="_blank" rel="noopener">obchodními podmínkami</a>.</span></label>
-   <p class="hint" style="margin:10px 0 0">Heslo si nastavíte bezpečně až v aplikaci, odkaz vám pošleme e-mailem.</p>
    <p class="err" id="regErr" role="alert" hidden></p>
    <button class="btn k" type="submit">Pokračovat k předplatnému →</button>
   </form>
@@ -613,13 +645,13 @@ document.querySelectorAll('.rv').forEach(el => io.observe(el));
 const stage = document.getElementById('stage'), fr = stage.querySelector('iframe');
 const fit = () => { const s = stage.clientWidth / 1100; fr.style.transform = `scale(${s})`; stage.style.height = Math.round(760 * s) + 'px'; };
 fit(); addEventListener('resize', fit);
-// Registration: step 1 contact details, step 2 plan; the choice sends everything to the app (no passwords on the web).
+// Registration: step 1 account details and password, step 2 plan.
 (function(){
  // Address of the app's public signup endpoint. Local app for now; switch to the hosted app before publishing.
  const API = location.hostname === 'aibotares.cz' || location.hostname === 'www.aibotares.cz'
   ? 'https://app.aibotares.cz/api/public/signup' : 'http://localhost:3000/api/public/signup';
- // Until the app is online, the public site sends registrations by e-mail and hides the Google button.
- const APP_ONLINE = false;
+ // The fallback e-mail flow stays in the code, but the live app now handles registration.
+ const APP_ONLINE = true;
  const IS_LOCAL = /^(127\.0\.0\.1|localhost)$/.test(location.hostname);
  const MAIL_MODE = !APP_ONLINE && !IS_LOCAL;
  if (MAIL_MODE) { document.getElementById('gReg').hidden = true; document.querySelector('#registr .or').hidden = true;
@@ -631,15 +663,290 @@ fit(); addEventListener('resize', fit);
   location.href=(local||APP)+'/auth/login?connection=google-oauth2&screen_hint=signup&returnTo=%2Fapp%2Fonboarding';});
  const f=document.getElementById('registr'), err=document.getElementById('regErr'), plans=document.getElementById('plans'), note=document.getElementById('planNote');
  const $=id=>document.getElementById(id);
- f.addEventListener('submit',e=>{e.preventDefault(); const miss=[...f.querySelectorAll('input[required]:not([type=checkbox])')].filter(i=>!i.value.trim()); const mail=$('re'), tel=$('rt');
-  let msg='', bad=null; if(miss.length){msg='Vyplňte prosím všechna pole.'; bad=miss[0];} else if(!mail.checkValidity()){msg='Zkontrolujte prosím e-mail.'; bad=mail;} else if(tel.value.replace(/\D/g,'').length<9){msg='Zkontrolujte prosím telefon.'; bad=tel;} else if(!$('rc').checked){msg='Potvrďte prosím souhlas se zpracováním údajů.'; bad=$('rc');}
+ const pass=$('rp'), pass2=$('rp2');
+ const COUNTRIES=[
+  ['AF','Afghánistán','+93'],
+  ['AX','Ålandy','+358'],
+  ['AL','Albánie','+355'],
+  ['DZ','Alžírsko','+213'],
+  ['AS','Americká Samoa','+1 684'],
+  ['VI','Americké Panenské ostrovy','+1 340'],
+  ['AD','Andorra','+376'],
+  ['AO','Angola','+244'],
+  ['AI','Anguilla','+1 264'],
+  ['AQ','Antarktida','+672'],
+  ['AG','Antigua a Barbuda','+1 268'],
+  ['AR','Argentina','+54'],
+  ['AM','Arménie','+374'],
+  ['AW','Aruba','+297'],
+  ['AU','Austrálie','+61'],
+  ['AZ','Ázerbájdžán','+994'],
+  ['BS','Bahamy','+1 242'],
+  ['BH','Bahrajn','+973'],
+  ['BD','Bangladéš','+880'],
+  ['BB','Barbados','+1 246'],
+  ['BE','Belgie','+32'],
+  ['BZ','Belize','+501'],
+  ['BY','Bělorusko','+375'],
+  ['BJ','Benin','+229'],
+  ['BM','Bermudy','+1 441'],
+  ['BT','Bhútán','+975'],
+  ['BO','Bolívie','+591'],
+  ['BA','Bosna a Hercegovina','+387'],
+  ['BW','Botswana','+267'],
+  ['BV','Bouvetův ostrov','+47'],
+  ['BR','Brazílie','+55'],
+  ['IO','Britské indickooceánské území','+246'],
+  ['VG','Britské Panenské ostrovy','+1 284'],
+  ['BN','Brunej','+673'],
+  ['BG','Bulharsko','+359'],
+  ['BF','Burkina Faso','+226'],
+  ['BI','Burundi','+257'],
+  ['CK','Cookovy ostrovy','+682'],
+  ['CW','Curaçao','+599'],
+  ['TD','Čad','+235'],
+  ['ME','Černá Hora','+382'],
+  ['CZ','Česko','+420'],
+  ['CN','Čína','+86'],
+  ['DK','Dánsko','+45'],
+  ['DM','Dominika','+1 767'],
+  ['DO','Dominikánská republika','+1 809'],
+  ['DJ','Džibutsko','+253'],
+  ['EG','Egypt','+20'],
+  ['EC','Ekvádor','+593'],
+  ['ER','Eritrea','+291'],
+  ['EE','Estonsko','+372'],
+  ['SZ','Eswatini','+268'],
+  ['ET','Etiopie','+251'],
+  ['FO','Faerské ostrovy','+298'],
+  ['FK','Falklandské ostrovy','+500'],
+  ['FJ','Fidži','+679'],
+  ['PH','Filipíny','+63'],
+  ['FI','Finsko','+358'],
+  ['FR','Francie','+33'],
+  ['GF','Francouzská Guyana','+594'],
+  ['TF','Francouzská jižní území','+262'],
+  ['PF','Francouzská Polynésie','+689'],
+  ['GA','Gabon','+241'],
+  ['GM','Gambie','+220'],
+  ['GH','Ghana','+233'],
+  ['GI','Gibraltar','+350'],
+  ['GD','Grenada','+1 473'],
+  ['GL','Grónsko','+299'],
+  ['GE','Gruzie','+995'],
+  ['GP','Guadeloupe','+590'],
+  ['GU','Guam','+1 671'],
+  ['GT','Guatemala','+502'],
+  ['GG','Guernsey','+44'],
+  ['GN','Guinea','+224'],
+  ['GW','Guinea-Bissau','+245'],
+  ['GY','Guyana','+592'],
+  ['HT','Haiti','+509'],
+  ['HM','Heardův ostrov a McDonaldovy ostrovy','+672'],
+  ['HN','Honduras','+504'],
+  ['HK','Hongkong – ZAO Číny','+852'],
+  ['CL','Chile','+56'],
+  ['HR','Chorvatsko','+385'],
+  ['IN','Indie','+91'],
+  ['ID','Indonésie','+62'],
+  ['IQ','Irák','+964'],
+  ['IR','Írán','+98'],
+  ['IE','Irsko','+353'],
+  ['IS','Island','+354'],
+  ['IT','Itálie','+39'],
+  ['IL','Izrael','+972'],
+  ['JM','Jamajka','+1 876'],
+  ['JP','Japonsko','+81'],
+  ['YE','Jemen','+967'],
+  ['JE','Jersey','+44'],
+  ['ZA','Jihoafrická republika','+27'],
+  ['GS','Jižní Georgie a Jižní Sandwichovy ostrovy','+500'],
+  ['KR','Jižní Korea','+82'],
+  ['SS','Jižní Súdán','+211'],
+  ['JO','Jordánsko','+962'],
+  ['KY','Kajmanské ostrovy','+1 345'],
+  ['KH','Kambodža','+855'],
+  ['CM','Kamerun','+237'],
+  ['CA','Kanada','+1'],
+  ['CV','Kapverdy','+238'],
+  ['BQ','Karibské Nizozemsko','+599'],
+  ['QA','Katar','+974'],
+  ['KZ','Kazachstán','+7'],
+  ['KE','Keňa','+254'],
+  ['KI','Kiribati','+686'],
+  ['CC','Kokosové ostrovy','+61'],
+  ['CO','Kolumbie','+57'],
+  ['KM','Komory','+269'],
+  ['CG','Kongo – Brazzaville','+242'],
+  ['CD','Kongo – Kinshasa','+243'],
+  ['CR','Kostarika','+506'],
+  ['CU','Kuba','+53'],
+  ['KW','Kuvajt','+965'],
+  ['CY','Kypr','+357'],
+  ['KG','Kyrgyzstán','+996'],
+  ['LA','Laos','+856'],
+  ['LS','Lesotho','+266'],
+  ['LB','Libanon','+961'],
+  ['LR','Libérie','+231'],
+  ['LY','Libye','+218'],
+  ['LI','Lichtenštejnsko','+423'],
+  ['LT','Litva','+370'],
+  ['LV','Lotyšsko','+371'],
+  ['LU','Lucembursko','+352'],
+  ['MO','Macao – ZAO Číny','+853'],
+  ['MG','Madagaskar','+261'],
+  ['HU','Maďarsko','+36'],
+  ['MY','Malajsie','+60'],
+  ['MW','Malawi','+265'],
+  ['MV','Maledivy','+960'],
+  ['ML','Mali','+223'],
+  ['MT','Malta','+356'],
+  ['MA','Maroko','+212'],
+  ['MH','Marshallovy ostrovy','+692'],
+  ['MQ','Martinik','+596'],
+  ['MU','Mauricius','+230'],
+  ['MR','Mauritánie','+222'],
+  ['YT','Mayotte','+262'],
+  ['UM','Menší odlehlé ostrovy USA','+1'],
+  ['MX','Mexiko','+52'],
+  ['FM','Mikronésie','+691'],
+  ['MD','Moldavsko','+373'],
+  ['MC','Monako','+377'],
+  ['MN','Mongolsko','+976'],
+  ['MS','Montserrat','+1 664'],
+  ['MZ','Mosambik','+258'],
+  ['MM','Myanmar (Barma)','+95'],
+  ['NA','Namibie','+264'],
+  ['NR','Nauru','+674'],
+  ['DE','Německo','+49'],
+  ['NP','Nepál','+977'],
+  ['NE','Niger','+227'],
+  ['NG','Nigérie','+234'],
+  ['NI','Nikaragua','+505'],
+  ['NU','Niue','+683'],
+  ['NL','Nizozemsko','+31'],
+  ['NF','Norfolk','+672'],
+  ['NO','Norsko','+47'],
+  ['NC','Nová Kaledonie','+687'],
+  ['NZ','Nový Zéland','+64'],
+  ['OM','Omán','+968'],
+  ['IM','Ostrov Man','+44'],
+  ['PK','Pákistán','+92'],
+  ['PW','Palau','+680'],
+  ['PS','Palestinská území','+970'],
+  ['PA','Panama','+507'],
+  ['PG','Papua-Nová Guinea','+675'],
+  ['PY','Paraguay','+595'],
+  ['PE','Peru','+51'],
+  ['PN','Pitcairnovy ostrovy','+64'],
+  ['CI','Pobřeží slonoviny','+225'],
+  ['PL','Polsko','+48'],
+  ['PR','Portoriko','+1 787'],
+  ['PT','Portugalsko','+351'],
+  ['AT','Rakousko','+43'],
+  ['RE','Réunion','+262'],
+  ['GQ','Rovníková Guinea','+240'],
+  ['RO','Rumunsko','+40'],
+  ['RU','Rusko','+7'],
+  ['RW','Rwanda','+250'],
+  ['GR','Řecko','+30'],
+  ['PM','Saint-Pierre a Miquelon','+508'],
+  ['SV','Salvador','+503'],
+  ['WS','Samoa','+685'],
+  ['SM','San Marino','+378'],
+  ['SA','Saúdská Arábie','+966'],
+  ['SN','Senegal','+221'],
+  ['KP','Severní Korea','+850'],
+  ['MK','Severní Makedonie','+389'],
+  ['MP','Severní Mariany','+1 670'],
+  ['SC','Seychely','+248'],
+  ['SL','Sierra Leone','+232'],
+  ['SG','Singapur','+65'],
+  ['SK','Slovensko','+421'],
+  ['SI','Slovinsko','+386'],
+  ['SO','Somálsko','+252'],
+  ['AE','Spojené arabské emiráty','+971'],
+  ['US','Spojené státy americké','+1'],
+  ['RS','Srbsko','+381'],
+  ['LK','Srí Lanka','+94'],
+  ['CF','Středoafrická republika','+236'],
+  ['SD','Súdán','+249'],
+  ['SR','Surinam','+597'],
+  ['SH','Svatá Helena','+290'],
+  ['LC','Svatá Lucie','+1 758'],
+  ['BL','Svatý Bartoloměj','+590'],
+  ['KN','Svatý Kryštof a Nevis','+1 869'],
+  ['MF','Svatý Martin (Francie)','+590'],
+  ['SX','Svatý Martin (Nizozemsko)','+1 721'],
+  ['ST','Svatý Tomáš a Princův ostrov','+239'],
+  ['VC','Svatý Vincenc a Grenadiny','+1 784'],
+  ['SY','Sýrie','+963'],
+  ['SB','Šalamounovy ostrovy','+677'],
+  ['ES','Španělsko','+34'],
+  ['SJ','Špicberky a Jan Mayen','+47'],
+  ['SE','Švédsko','+46'],
+  ['CH','Švýcarsko','+41'],
+  ['TJ','Tádžikistán','+992'],
+  ['TZ','Tanzanie','+255'],
+  ['TH','Thajsko','+66'],
+  ['TW','Tchaj-wan','+886'],
+  ['TG','Togo','+228'],
+  ['TK','Tokelau','+690'],
+  ['TO','Tonga','+676'],
+  ['TT','Trinidad a Tobago','+1 868'],
+  ['TN','Tunisko','+216'],
+  ['TR','Turecko','+90'],
+  ['TM','Turkmenistán','+993'],
+  ['TC','Turks a Caicos','+1 649'],
+  ['TV','Tuvalu','+688'],
+  ['UG','Uganda','+256'],
+  ['UA','Ukrajina','+380'],
+  ['UY','Uruguay','+598'],
+  ['UZ','Uzbekistán','+998'],
+  ['CX','Vánoční ostrov','+61'],
+  ['VU','Vanuatu','+678'],
+  ['VA','Vatikán','+379'],
+  ['GB','Velká Británie','+44'],
+  ['VE','Venezuela','+58'],
+  ['VN','Vietnam','+84'],
+  ['TL','Východní Timor','+670'],
+  ['WF','Wallis a Futuna','+681'],
+  ['ZM','Zambie','+260'],
+  ['EH','Západní Sahara','+212'],
+  ['ZW','Zimbabwe','+263']
+ ];
+ const countryByCode=new Map(COUNTRIES.map(c=>[c[0],c]));
+ const flag=code=>code.replace(/./g,c=>String.fromCodePoint(127397+c.charCodeAt(0)));
+ const countryOption=(code,label)=>{const [,name,prefix]=countryByCode.get(code); const o=document.createElement('option'); o.value=prefix; o.textContent=`${flag(code)} ${prefix} ${label||name}`; return o;};
+ f.querySelectorAll('.pw-toggle').forEach(button=>button.addEventListener('click',()=>{
+  const input=$(button.dataset.togglePassword), show=input.type==='password';
+  input.type=show?'text':'password';
+  button.setAttribute('aria-pressed',String(show));
+  button.setAttribute('aria-label',button.dataset[show?'labelShow':'labelHide']);
+ }));
+ const clearPasswords=()=>{
+  [pass,pass2].forEach(input=>input.value='');
+  f.querySelectorAll('.pw-toggle').forEach(button=>{
+   $(button.dataset.togglePassword).type='password';
+   button.setAttribute('aria-pressed','false');
+   button.setAttribute('aria-label',button.dataset.labelShow);
+  });
+ };
+ const cc=$('cc'), frequent=['CZ','SK','DE','AT','PL','UA','GB','US'];
+ const frequentGroup=document.createElement('optgroup'); frequentGroup.label='Časté země'; frequent.forEach(code=>frequentGroup.append(countryOption(code,code==='US'?'USA':null)));
+ const allGroup=document.createElement('optgroup'); allGroup.label='Všechny země'; COUNTRIES.forEach(([code])=>allGroup.append(countryOption(code)));
+ cc.replaceChildren(frequentGroup,allGroup); cc.value='+420';
+ f.addEventListener('submit',e=>{e.preventDefault(); const miss=[...f.querySelectorAll('input[required]:not([type=checkbox])')].filter(i=>!i.value.trim()); const mail=$('re'), tel=$('rt'), telDigits=tel.value.replace(/\D/g,'');
+  const passwordValid=pass.value.length>=6&&/\p{Lu}/u.test(pass.value)&&(pass.value.match(/\p{Nd}/gu)||[]).length>=2&&/[^\p{L}\p{Nd}\s]/u.test(pass.value);
+  let msg='', bad=null; if(miss.length){msg='Vyplňte prosím všechna pole.'; bad=miss[0];} else if(!mail.checkValidity()){msg='Zkontrolujte prosím e-mail.'; bad=mail;} else if(telDigits.length<6||telDigits.length>14){msg='Zkontrolujte prosím telefon.'; bad=tel;} else if(!passwordValid){msg='Heslo musí mít aspoň 6 znaků, jedno velké písmeno, 2 číslice a 1 speciální znak.'; bad=pass;} else if(pass.value!==pass2.value){msg='Hesla se neshodují.'; bad=pass2;} else if(!$('rc').checked){msg='Potvrďte prosím souhlas se zpracováním údajů.'; bad=$('rc');}
   if(msg){err.textContent=msg; err.hidden=false; bad.focus(); return;}
   err.hidden=true; f.hidden=true; plans.hidden=false; plans.scrollIntoView({block:'nearest'}); plans.querySelector('.plan').focus();});
  let sending=false;
  const send=async (plan,label)=>{ if(sending) return; sending=true;
   const btns=plans.querySelectorAll('button'); btns.forEach(b=>b.disabled=true);
   note.textContent='Odesíláme registraci…'; note.hidden=false;
-  const body={name:$('rn').value.trim(), company:$('rk').value.trim(), email:$('re').value.trim(), phone:$('rt').value.trim(), plan, consent:true, website:$('rw').value};
+  const phone=`${$('cc').value} ${$('rt').value.replace(/\D/g,'')}`;
+  const body={name:$('rn').value.trim(), company:$('rk').value.trim(), email:$('re').value.trim(), phone, password:pass.value, plan, consent:true, website:$('rw').value};
   if (MAIL_MODE) {
    if (body.website) { note.textContent='Děkujeme.'; return; }
    const text=`Dobrý den,\n\nmám zájem o AI Bot Ares.\n\nJméno: ${body.name}\nRealitní kancelář: ${body.company}\nE-mail: ${body.email}\nTelefon: ${body.phone}\nTarif: ${label}\nSouhlas se zpracováním údajů: ano\n`;
@@ -650,9 +957,28 @@ fit(); addEventListener('resize', fit);
   try{
    const local=/^(127\.0\.0\.1|localhost)$/.test(location.hostname) && localStorage.getItem('aresApi'); // local testing only
    const r=await fetch(local||API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
-   if(r.ok){ note.textContent=`Hotovo, registrace dorazila (${label}). Ozveme se vám na ${body.email} s odkazem pro nastavení hesla.`; plans.querySelector('.plan-grid').hidden=true; $('skipPay').hidden=true; return; }
-   note.textContent = r.status===429 ? 'Moc pokusů za sebou. Zkuste to prosím za pár minut.' : r.status===400 ? 'Některý údaj nesedí. Vraťte se prosím a zkontrolujte ho.' : 'Registraci se teď nepodařilo odeslat. Zkuste to prosím znovu.';
-  }catch(_){ note.textContent='Registraci se teď nepodařilo odeslat. Zkontrolujte připojení a zkuste to znovu.'; }
+   const data=await r.json().catch(()=>null);
+   const apiMessage=typeof data?.message==='string'&&data.message.trim()?data.message.trim():'';
+   clearPasswords();
+   if(r.ok){
+    note.hidden=false; note.textContent='Účet je založený, přihlašujeme vás…';
+    const login=typeof data?.login==='string'&&data.login.trim()?data.login.trim():`https://app.aibotares.cz/auth/login?login_hint=${encodeURIComponent(body.email)}&returnTo=%2Fapp%2Fonboarding`;
+    (async()=>{try{ if(window.PasswordCredential&&navigator.credentials){ await navigator.credentials.store(new PasswordCredential({id:body.email,password:body.password,name:body.name})); } }catch(_){} location.href=login; })();
+    return;
+   }
+   const fallback=r.status===429?'Moc pokusů za sebou. Zkuste to prosím za pár minut.':r.status===400?'Některý údaj nesedí. Vraťte se prosím a zkontrolujte ho.':'Registraci se teď nepodařilo odeslat. Zkuste to prosím znovu.';
+   const message=apiMessage||fallback;
+   if(r.status===400){
+    note.hidden=true; plans.hidden=true; f.hidden=false; err.textContent=message; err.hidden=false;
+    f.scrollIntoView({block:'nearest'}); pass.focus();
+   }else{
+    note.textContent=message; note.hidden=false;
+    if(r.status===409){
+     note.append(document.createTextNode(' '));
+     const link=document.createElement('a'); link.href='https://app.aibotares.cz/auth/login?returnTo=%2Fapp'; link.textContent='Přihlásit se'; note.append(link);
+    }
+   }
+  }catch(_){ clearPasswords(); note.textContent='Registraci se teď nepodařilo odeslat. Zkontrolujte připojení a zkuste to znovu.'; }
   sending=false; btns.forEach(b=>b.disabled=false);
  };
  plans.querySelectorAll('.plan').forEach(b=>b.addEventListener('click',()=>{plans.querySelectorAll('.plan').forEach(x=>x.classList.toggle('sel',x===b)); send(b.dataset.p.toUpperCase(), `tarif ${b.dataset.p}`);}));
@@ -665,7 +991,7 @@ fit(); addEventListener('resize', fit);
 <script>
 // Login: with the app online (or locally) go straight to the app's secure sign-in; otherwise a small window explains it is coming.
 (function(){const d=document.getElementById('loginD'), f=document.getElementById('loginF'), msg=document.getElementById('loginMsg');
- const APP_ONLINE=false, IS_LOCAL=/^(127\.0\.0\.1|localhost)$/.test(location.hostname);
+ const APP_ONLINE=true, IS_LOCAL=/^(127\.0\.0\.1|localhost)$/.test(location.hostname);
  const APP = IS_LOCAL ? (localStorage.getItem('aresApp')||'http://localhost:3000') : 'https://app.aibotares.cz';
  if (!APP_ONLINE && !IS_LOCAL) { f.querySelectorAll('label,input,button[type=submit]').forEach(el=>el.hidden=true); f.querySelector('.hint').textContent='Přihlášení do aplikace spouštíme.'; msg.hidden=false; }
  document.getElementById('openLogin').addEventListener('click',()=>{
