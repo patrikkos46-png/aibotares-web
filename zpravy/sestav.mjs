@@ -10,6 +10,7 @@ export const USER_AGENT = 'AresZpravy/1.0 (+https://aibotares.cz/zpravy.html)';
 export const TOPICS = [
   'Hypotéky a sazby',
   'Nájem',
+  'Komerční a investice',
   'Zákony a úřady',
   'Stavba',
   'Ceny a trh',
@@ -388,6 +389,7 @@ export function isExcludedTitle(title) {
   const folded = foldCzech(title);
   if (containsRoot(folded, 'pozvank|zveme')) return true;
   if (containsRoot(folded, 'odstavk|vypad(?:ek|[ky])')) return true;
+  if (/\((?:video|foto)\)/iu.test(title)) return true;
   if (containsRoot(folded, 'podcast|stavi(?:me)?\\s+na\\s+faktech')) return true;
   if (containsRoot(folded, 'pf\\s*(?:19|20)\\d{2}(?![\\p{L}\\p{N}])')) return true;
   return false;
@@ -422,34 +424,47 @@ export function isRelevantTitle(title) {
   return patterns.some((pattern) => containsRoot(folded, pattern));
 }
 
+// Přísný výběr pro obecné kanály, kde je realit jen zlomek.
+export function isStrictlyRealEstate(title) {
+  if (isExcludedTitle(title)) return false;
+  if (hasBytWord(title)) return true;
+  return containsRoot(foldCzech(title), [
+    'nemovit', 'bydlen', 'hypote(?:k|c)', 'realitn', 'katastr', 'developer',
+    'pronaj(?:em|m)', 'najem(?:n[^\\s]*\\s+(?:byt|bydl|trh)|ne(?![\\p{L}])|nik)', 'najmy', 'stavebn\\p{L}*\\s+(?:zakon|rizen|urad|povolen|pozemk|sporen)',
+    'novel\\p{L}*\\s+stavebn', 'stavebnictv', 'bytov\\p{L}*\\s+(?:dum|dom|vystavb|druzstv|krize|nouz)',
+    'rodinn\\p{L}*\\s+(?:dum|dom)', 'stavebni\\p{L}*\\s+produkc', 'dan\\p{L}*\\s+z\\s+nemovit',
+  ].join('|'));
+}
+
+// Širší výběr pro realitní rubriky: i kanceláře, haly, projekty a stavby.
+export function isBroadlyRealEstate(title) {
+  if (isExcludedTitle(title)) return false;
+  return isRelevantTitle(title) || containsRoot(foldCzech(title), [
+    'kancelar', 'budov', 'palac', 'obchodni\\p{L}*\\s+centr', 'retail', 'prumyslov', 'logisti', 'hal(?:a|y|u|ach)(?![\\p{L}])',
+    'dum(?![\\p{L}])', 'dom(?:y|u|ech|em)(?![\\p{L}])', 'apartman', 'chat(?:a|y|u)(?![\\p{L}])', 'vil(?:a|y|u)(?![\\p{L}])',
+    'ctvrt(?:i|e)?(?![\\p{L}\\s]*let)', 'brownfield', 'staveb', 'stavb', 'vlastnik', 'svj(?![\\p{L}])', 'kolej',
+    'zastavb', 'prohlidk', 'm2(?![\\p{L}\\p{N}])', 'm²', 'rezidenc', 'podlazi', 'metr(?:y|u)?(?![\\p{L}])', 'architekt',
+  ].join('|'));
+}
+
+function passesFilter(title, filter) {
+  if (filter === 'prisne') return isStrictlyRealEstate(title);
+  if (filter === 'reality') return isBroadlyRealEstate(title);
+  if (filter === 'slova') return isRelevantTitle(title);
+  return !isExcludedTitle(title);
+}
+
 export function classifyTopic(title) {
   const folded = foldCzech(title);
-  if (containsRoot(
-    folded,
-    'hypote(?:k|c)|urokov\\p{L}*\\s+(?:saz|mir)|zakladni\\p{L}*\\s+urokov',
-  )) {
-    return TOPICS[0];
-  }
-  if (containsRoot(folded, 'naj(?:em|m)|pronaj')) return TOPICS[1];
-  if (containsRoot(
-    folded,
-    'zakon|novel|vyhlask|narizen|urad|ministr|mmr|digitalizac|statni\\s+sprav',
-  )) {
-    return TOPICS[2];
-  }
-  if (containsRoot(
-    folded,
-    'staveb|stavenist|vystavb|develop|rekonstrukc|zatepl|katastr|uzemn\\p{L}*\\s+plan|pozemk',
-  )) {
-    return TOPICS[3];
-  }
-  if (containsRoot(
-    folded,
-    'cen(?:a|y|ach|am|ou|ovy|ove)|trh|inflac|spotrebitel|zdraz|zlevn',
-  )) {
-    return TOPICS[4];
-  }
-  return TOPICS[4];
+  const has = (pattern) => containsRoot(folded, pattern);
+  if (has('hypote(?:k|c)|urokov\\p{L}*\\s+(?:saz|mir)|zakladni\\p{L}*\\s+urokov')) return 'Hypotéky a sazby';
+  if (has('kancelar|obchodni\\p{L}*\\s+centr|retail|logisti|prumyslov|komercn|investic|investor|fond(?:u|y|um)?(?![\\p{L}])|palac|koupil|prodal|(?:75|\\d+)\\s*%\\s+pronajat')
+    && !has('bytov|dostupn|najemn\\p{L}*\\s+bydl')) return 'Komerční a investice';
+  if (has('naj(?:em|m)|pronaj')) return 'Nájem';
+  if (has('zakon|novel|vyhlask|narizen|urad|ministr|mmr|digitalizac|statni\\s+sprav|dan(?:e|i|ove)?(?![\\p{L}])')) return 'Zákony a úřady';
+  if (has('zdraz|zlevn')) return 'Ceny a trh';
+  if (has('staveb|stavb|stavenist|stavi(?![\\p{L}])|postavi|vystavb|develop|rekonstrukc|zatepl|katastr|uzemn\\p{L}*\\s+plan|pozemk|zasitovan|dokonc|kolaudac')) return 'Stavba';
+  return 'Ceny a trh';
 }
 
 export function parseFeed(xml, source, now = new Date()) {
@@ -477,8 +492,7 @@ export function parseFeed(xml, source, now = new Date()) {
       !title
       || !url
       || !datum
-      || isExcludedTitle(title)
-      || (source.filtr === 'slova' && !isRelevantTitle(title))
+      || !passesFilter(title, source.filtr)
     ) {
       skipped += 1;
       continue;
@@ -733,6 +747,26 @@ function urlKey(url) {
   }
 }
 
+const NEAR_DUPLICATE_MS = 4 * DAY_MS;
+
+function titleStems(title) {
+  return new Set(normalizeTitleForDedupe(title)
+    .replace(/(?<![\p{L}\p{N}])osmi?(?![\p{L}\p{N}])/gu, '8')
+    .split(' ')
+    .filter((word) => word.length >= 4 || /^\d+$/.test(word))
+    .map((word) => word.slice(0, 5)));
+}
+
+// Skoro stejný titulek během pár dní bývá tatáž zpráva vydaná dvakrát.
+export function areNearDuplicates(left, right) {
+  if (Math.abs(Date.parse(left.datum) - Date.parse(right.datum)) > NEAR_DUPLICATE_MS) return false;
+  const a = titleStems(left.titulek);
+  const b = titleStems(right.titulek);
+  if (Math.min(a.size, b.size) < 5) return false;
+  const shared = [...a].filter((stem) => b.has(stem)).length;
+  return shared / Math.max(a.size, b.size) >= 0.7;
+}
+
 export function dedupeArticles(articles) {
   const seenUrls = new Set();
   const seenTitles = new Set();
@@ -749,6 +783,7 @@ export function dedupeArticles(articles) {
       seenUrls.has(canonicalUrl)
       || (normalizedTitle && seenTitles.has(normalizedTitle))
       || (articleKey && seenArticles.has(articleKey))
+      || result.some((kept) => areNearDuplicates(kept, article))
     ) {
       continue;
     }
@@ -837,7 +872,7 @@ export function selectArticles(
   const unique = dedupeArticles(ordered);
   const sourceCount = new Set(unique.map((article) => article.zdroj)).size;
   const sourceLimit = sourceCount > 1
-    ? Math.max(1, Math.floor(maxClanku * 0.6))
+    ? Math.max(1, Math.floor(maxClanku * 0.8))
     : maxClanku;
   const perSource = new Map();
   const selected = [];
@@ -1436,14 +1471,13 @@ function sourceByName(configSources) {
   return { result, byId };
 }
 
-function sanitizeStoredArticle(raw, source, now, applyFilter) {
+function sanitizeStoredArticle(raw, source, now, applyFilter, filters = [source.filtr]) {
   if (!raw || typeof raw !== 'object') return null;
   const title = cleanTitle(raw.titulek, source);
   const url = normalizeArticleUrl(raw.url, source);
   const date = parseArticleDate(raw.datum, now);
   if (!title || !url || !date) return null;
-  if (applyFilter && isExcludedTitle(title)) return null;
-  if (applyFilter && source.filtr === 'slova' && !isRelevantTitle(title)) return null;
+  if (applyFilter && !filters.some((filter) => passesFilter(title, filter))) return null;
   return {
     titulek: title,
     url,
@@ -1580,28 +1614,15 @@ export async function runBuild(options = {}) {
   }
 
   const sources = sourceByName(config.zdroje);
-  const configuredCount = new Map();
-  const successfulCount = new Map();
-  for (const source of config.zdroje) {
-    configuredCount.set(source.nazev, (configuredCount.get(source.nazev) ?? 0) + 1);
-  }
-  for (const id of loadedSourceIds) {
-    const source = config.zdroje.find((item) => item.id === id);
-    successfulCount.set(source.nazev, (successfulCount.get(source.nazev) ?? 0) + 1);
-  }
-  const fullyRefreshedNames = new Set(
-    [...configuredCount.keys()].filter(
-      (name) => successfulCount.get(name) === configuredCount.get(name),
-    ),
-  );
-
   const hiddenKeys = buildHiddenKeys(config.skryte);
   const candidates = [];
 
   for (const raw of previous.clanky) {
     const source = sources.result.get(raw?.zdroj);
-    if (!source || fullyRefreshedNames.has(source.nazev)) continue;
-    const article = sanitizeStoredArticle(raw, source, nowDate, true);
+    if (!source) continue;
+    // Kanály drží jen posledních pár desítek zpráv, starší si proto pamatujeme do maxDni.
+    const filters = config.zdroje.filter((item) => item.nazev === source.nazev).map((item) => item.filtr);
+    const article = sanitizeStoredArticle(raw, source, nowDate, true, filters);
     if (article && !articleIsHidden(article, hiddenKeys)) {
       candidates.push({ ...article, __preferred: 0 });
     }

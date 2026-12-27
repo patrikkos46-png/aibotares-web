@@ -5,7 +5,10 @@ import os from 'node:os';
 import path from 'node:path';
 
 import {
+  areNearDuplicates,
   cleanTitle,
+  isBroadlyRealEstate,
+  isStrictlyRealEstate,
   classifyTopic,
   decodeXmlBytes,
   dedupeArticles,
@@ -457,7 +460,7 @@ test('deduplikace odstraní stejnou URL, normalizovaný titulek i číslo člán
   ]);
 });
 
-test('výběr dodrží stáří, počet a limit 60 procent pro jeden název zdroje', () => {
+test('výběr dodrží stáří, počet a limit 80 procent pro jeden název zdroje', () => {
   const make = (zdroj, day, index) => ({
     titulek: `${zdroj} titulek ${index}`,
     url: `https://example.cz/${zdroj}/${index}`,
@@ -480,8 +483,8 @@ test('výběr dodrží stáří, počet a limit 60 procent pro jeden název zdro
     counts[article.zdroj] = [...(counts[article.zdroj] ?? []), article];
   }
   assert.equal(selected.length, 5);
-  assert.equal(counts.A.length, 3);
-  assert.equal(counts.B.length, 2);
+  assert.equal(counts.A.length, 4);
+  assert.equal(counts.B.length, 1);
   assert.equal(selected.some((article) => article.zdroj === 'C'), false);
 });
 
@@ -736,4 +739,30 @@ test('titulek z MMR useknutý na 100 znaků končí celým slovem a třemi tečk
   assert.ok(vysledek.endsWith('…') && !vysledek.includes('Úř'));
   assert.equal(cleanTitle('Novela stavebního zákona', { id: 'mmr' }), 'Novela stavebního zákona');
   assert.equal(cleanTitle(dlouhy, { id: 'cnb' }), dlouhy);
+});
+
+test('přísný výběr pustí jen reality, širší i komerční budovy', () => {
+  for (const title of ['Druhá splátka daně z nemovitostí se blíží', 'Tisíce bytů potřebují úřady (audio)', 'Vláda mění stavební zákon']) {
+    assert.ok(isStrictlyRealEstate(title), title);
+  }
+  for (const title of ['Vzácné majny se zabydlují v jihlavské zoo', 'Inflace v USA klesla', 'Alpaky a klokan na Statku', 'Firma najme sto lidí']) {
+    assert.ok(!isStrictlyRealEstate(title), title);
+  }
+  assert.ok(isBroadlyRealEstate('PSN koupila Škodův palác v centru Prahy'));
+  assert.ok(!isBroadlyRealEstate('V Alzheimer centrech už je 26 tisíc Čechů'));
+  assert.ok(!isBroadlyRealEstate('Chceš vlastní bydlení? (video)'));
+});
+
+test('témata rozliší komerční zprávy, stavbu a ceny', () => {
+  assert.equal(classifyTopic('PSN koupila Škodův palác v centru Prahy'), 'Komerční a investice');
+  assert.equal(classifyTopic('Pozemky pro bydlení zdražily za deset let'), 'Ceny a trh');
+  assert.equal(classifyTopic('Hrubá stavba kolejí v Ostravě je dokončena'), 'Stavba');
+});
+
+test('skoro stejný titulek do čtyř dnů je tatáž zpráva, jiný obsah ne', () => {
+  const a = { titulek: 'Hypotéky poprvé po osmi měsících nepatrně zlevnily, šestiprocentní hranice zatím zůstává nepokořená', datum: '2026-12-10T08:00:00Z' };
+  const b = { titulek: 'Hypotéky poprvé po 8 měsících nepatrně zlevnily, šestiprocentní hranice zatím zůstává nepokořená', datum: '2026-12-09T08:00:00Z' };
+  assert.ok(areNearDuplicates(a, b));
+  assert.ok(!areNearDuplicates(a, { ...b, datum: '2026-11-09T08:00:00Z' }));
+  assert.ok(!areNearDuplicates(a, { titulek: 'Hypotéky v Česku začaly zlevňovat, po osmi měsících zdražování', datum: a.datum }));
 });

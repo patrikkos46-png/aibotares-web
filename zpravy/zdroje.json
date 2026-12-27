@@ -9,7 +9,7 @@
         "kurzy.cz",
         "bydlet.cz"
       ],
-      "filtr": "vse",
+      "filtr": "reality",
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0/deed.cs",
       "podminky": "https://www.kurzy.cz/rss/zpravy-podminky-prebirani.htm",
@@ -24,7 +24,97 @@
         "kurzy.cz",
         "bydlet.cz"
       ],
-      "filtr": "vse",
+      "filtr": "reality",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/deed.cs",
+      "podminky": "https://www.kurzy.cz/rss/zpravy-podminky-prebirani.htm",
+      "overeno": "2026-12-27"
+    },
+    {
+      "id": "kurzy-stavebni-sporeni",
+      "nazev": "Kurzy.cz",
+      "web": "https://www.kurzy.cz/",
+      "rss": "https://www.kurzy.cz/zpravy/util/forext.dat?type=rss&col=wzStavebni",
+      "hosty": [
+        "kurzy.cz",
+        "bydlet.cz"
+      ],
+      "filtr": "prisne",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/deed.cs",
+      "podminky": "https://www.kurzy.cz/rss/zpravy-podminky-prebirani.htm",
+      "overeno": "2026-12-27"
+    },
+    {
+      "id": "kurzy-dane",
+      "nazev": "Kurzy.cz",
+      "web": "https://www.kurzy.cz/",
+      "rss": "https://www.kurzy.cz/zpravy/util/forext.dat?type=rss&col=wzDane",
+      "hosty": [
+        "kurzy.cz",
+        "bydlet.cz"
+      ],
+      "filtr": "prisne",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/deed.cs",
+      "podminky": "https://www.kurzy.cz/rss/zpravy-podminky-prebirani.htm",
+      "overeno": "2026-12-27"
+    },
+    {
+      "id": "kurzy-fondy",
+      "nazev": "Kurzy.cz",
+      "web": "https://www.kurzy.cz/",
+      "rss": "https://www.kurzy.cz/zpravy/util/forext.dat?type=rss&col=wzFondy",
+      "hosty": [
+        "kurzy.cz",
+        "bydlet.cz"
+      ],
+      "filtr": "prisne",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/deed.cs",
+      "podminky": "https://www.kurzy.cz/rss/zpravy-podminky-prebirani.htm",
+      "overeno": "2026-12-27"
+    },
+    {
+      "id": "kurzy-uvery",
+      "nazev": "Kurzy.cz",
+      "web": "https://www.kurzy.cz/",
+      "rss": "https://www.kurzy.cz/zpravy/util/forext.dat?type=rss&col=wzUvery",
+      "hosty": [
+        "kurzy.cz",
+        "bydlet.cz"
+      ],
+      "filtr": "prisne",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/deed.cs",
+      "podminky": "https://www.kurzy.cz/rss/zpravy-podminky-prebirani.htm",
+      "overeno": "2026-12-27"
+    },
+    {
+      "id": "kurzy-podnikani",
+      "nazev": "Kurzy.cz",
+      "web": "https://www.kurzy.cz/",
+      "rss": "https://www.kurzy.cz/zpravy/util/forext.dat?type=rss&col=wzPodnikani",
+      "hosty": [
+        "kurzy.cz",
+        "bydlet.cz"
+      ],
+      "filtr": "prisne",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/deed.cs",
+      "podminky": "https://www.kurzy.cz/rss/zpravy-podminky-prebirani.htm",
+      "overeno": "2026-12-27"
+    },
+    {
+      "id": "kurzy-vse",
+      "nazev": "Kurzy.cz",
+      "web": "https://www.kurzy.cz/",
+      "rss": "https://www.kurzy.cz/zpravy/util/forext.dat?type=rss",
+      "hosty": [
+        "kurzy.cz",
+        "bydlet.cz"
+      ],
+      "filtr": "prisne",
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0/deed.cs",
       "podminky": "https://www.kurzy.cz/rss/zpravy-podminky-prebirani.htm",
@@ -35,6 +125,20 @@
       "nazev": "TZB-info",
       "web": "https://www.tzb-info.cz/",
       "rss": "https://www.tzb-info.cz/rss/clanky-stavba.xml",
+      "hosty": [
+        "tzb-info.cz"
+      ],
+      "filtr": "slova",
+      "licence": "",
+      "licenceUrl": "",
+      "podminky": "https://www.tzb-info.cz/rss-zdroje-portalu-tzb-info",
+      "overeno": "2026-12-27"
+    },
+    {
+      "id": "tzb-info-vse",
+      "nazev": "TZB-info",
+      "web": "https://www.tzb-info.cz/",
+      "rss": "https://www.tzb-info.cz/rss/index.xml",
       "hosty": [
         "tzb-info.cz"
       ],
@@ -85,10 +189,45 @@
       "licenceUrl": "",
       "podminky": "https://mmr.gov.cz/cs/ostatni/web/rss",
       "overeno": "2026-12-27"
+    },
+    {
+      "id": "mfcr",
+      "nazev": "Ministerstvo financí",
+      "web": "https://mf.gov.cz/",
+      "rss": "https://mf.gov.cz/cs/rss/tiskove-zpravy-rss",
+      "hosty": [
+        "mf.gov.cz"
+      ],
+      "filtr": "prisne",
+      "licence": "",
+      "licenceUrl": "",
+      "podminky": "https://mf.gov.cz/cs/rss",
+      "overeno": "2026-12-27"
     }
   ],
-  "skryte": [],
+  "skryte": [
+    "https://zpravy.kurzy.cz/886771-nova-najemni-smlouva-zajisti-stabilitu-dostihoveho-zavodiste-ve-velke-chuchli/",
+    "https://zpravy.kurzy.cz/886591-nazory-a-argumenty-julie-hrstkova-ai-zrychli-zadluzovani-ceska-zvyseni-dani-z-kapitalu-ci/",
+    "https://zpravy.kurzy.cz/886237-vyhled-ceskych-dolarovych-milionaru-na-2027-jistotou-jsou-private-equity-a-akcie-skeptiku-pribylo/",
+    "https://zpravy.kurzy.cz/886018-sbirka-pomahajici-plzen-rozdeli-dalsich-213-tisic-korun-lidem-v-bytove-nouzi/",
+    "https://zpravy.kurzy.cz/885846-jihoceske-odpoledne-skvosty-v-nenapadnem-rodinnem-dome-v-bechyni-rezbari-sedinovi-vystavuji-sve/",
+    "https://zpravy.kurzy.cz/885623-srbsko-po-explozi-bytova-nouze-vanocni-design-market-audio/",
+    "https://zpravy.kurzy.cz/885588-ostry-vzkaz-z-anthropicu-ceo-pali-do-technologickych-lidru-a-varuje-pred-katastrofou-ai/",
+    "https://zpravy.kurzy.cz/885428-bude-vas-byt-par-dni-prazdny-myslete-na-domaci-veto/",
+    "https://zpravy.kurzy.cz/885356-rozpad-rodiny-obavy-o-deti-i-ztrata-bydleni-obcanske-poradny-pomahaji-valecnym-veteranum-v/",
+    "https://zpravy.kurzy.cz/884895-na-davky-statni-socialni-podpory-slo-56-5-mld-kc-vydaje-na-bydleni-stale-rostou/",
+    "https://zpravy.kurzy.cz/884894-kde-zije-nejvic-prijemcu-pridavku-na-dite-a-prispevku-na-bydleni/",
+    "https://zpravy.kurzy.cz/884893-socialni-davky-v-krajich-davek-ubyva-prispevku-na-bydleni-pribyva/",
+    "https://zpravy.kurzy.cz/884657-drahe-tulipany-levne-hypoteky-bubliny-na-burze-a-falsovani-statistik-jak-vznikaji-financni/",
+    "https://zpravy.kurzy.cz/884569-nepodcenujte-britanii-invesco-u-ni-vidi-prilezitosti-v-dluhopisech-akciich-i-nemovitostech/",
+    "https://zpravy.kurzy.cz/884606-plzenanum-ceny-v-roce-2027-nevzrostou-temer-vubec-nebo-jen-mirne-na-stejne-vysi-jako-letos-tak/",
+    "https://zpravy.kurzy.cz/884207-navrh-rozpoctu-je-krokem-do-deficitu-katastroficky-ale-neni-mini-poradce-premiera-singer-audio/",
+    "https://zpravy.kurzy.cz/884114-vydaje-statni-socialni-podpory-v-regionu-vzrostly-predevsim-diky-vyssim-vydajum-prispevku-na-bydleni/",
+    "https://zpravy.kurzy.cz/884040-spanelsko-vyuzivalo-imigraci-vedome-k-udrzeni-penzi-a-to-zvedlo-naklady-na-bydleni-coz-polozilo/",
+    "https://zpravy.kurzy.cz/880362-drony-umi-dorucit-nakup-za-15-minut-v-cesku-se-zatim-testuji-startovat-by-mohly-z-parkovist/",
+    "https://zpravy.kurzy.cz/879129-kratke-zpravy-banky-hypoteky-moneta-doosan-cez/"
+  ],
   "rucne": [],
-  "maxDni": 45,
-  "maxClanku": 120
+  "maxDni": 90,
+  "maxClanku": 350
 }
