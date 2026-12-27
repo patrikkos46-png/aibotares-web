@@ -1,0 +1,544 @@
+{
+  "aktualizovano": "2026-12-27T11:51:21.654Z",
+  "clanky": [
+    {
+      "titulek": "Skupina FETTERS posiluje ve vlastním developmentu i projektovém řízení",
+      "url": "https://stavba.tzb-info.cz/30871-skupina-fetters-posiluje-ve-vlastnim-developmentu-i-projektovem-rizeni",
+      "zdroj": "TZB-info",
+      "datum": "2026-12-26T23:00:00.000Z",
+      "tema": "Stavba"
+    },
+    {
+      "titulek": "Technologická transformace ve stavebnictví pokračuje nebývalým tempem",
+      "url": "https://elektro.tzb-info.cz/informacni-a-telekomunikacni-technologie/30870-technologicka-transformace-ve-stavebnictvi-pokracuje-nebyvalym-tempem",
+      "zdroj": "TZB-info",
+      "datum": "2026-12-25T23:00:00.000Z",
+      "tema": "Stavba"
+    },
+    {
+      "titulek": "Co bude s jednotným enviromentálním stanoviskem (JES) v rámci přechodných ustanovení novely stavebního zákona",
+      "url": "https://stavba.tzb-info.cz/stavebni-pravo-stavebni-rizeni-a-stavebni-zakony/30865-co-bude-s-jednotnym-enviromentalnim-stanoviskem-jes-v-ramci-prechodnych-ustanoveni-novely-stavebniho-zakona",
+      "zdroj": "TZB-info",
+      "datum": "2026-12-23T23:00:00.000Z",
+      "tema": "Zákony a úřady"
+    },
+    {
+      "titulek": "Hypotéky zdražily a lidé si jich berou méně. Na jak drahý byt dnes dosáhne domácnost s běžným příjmem?",
+      "url": "https://www.bydlet.cz/886816-hypoteky-zdrazily-a-lide-si-jich-berou-mene-na-jak-drahy-byt-dnes-dosahne-domacnost-s-beznym/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-23T08:48:41.000Z",
+      "tema": "Hypotéky a sazby"
+    },
+    {
+      "titulek": "Rok 2027 přinese dražší hypotéky a větší zájem o investice na stáří, očekává šéf ČASF Marek Černoch",
+      "url": "https://zpravy.kurzy.cz/886741-rok-2027-prinese-drazsi-hypoteky-a-vetsi-zajem-o-investice-na-stari-ocekava-sef-casf-marek-cernoch/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-22T15:03:30.000Z",
+      "tema": "Hypotéky a sazby"
+    },
+    {
+      "titulek": "Zprávy ze Severu: Tisíce bytů potřebují úřady pro lidi v bytové nebo existenční krizi. Mají jich patnáct v celé republice (audio)",
+      "url": "https://zpravy.kurzy.cz/886782-zpravy-ze-severu-tisice-bytu-potrebuji-urady-pro-lidi-v-bytove-nebo-existencni-krizi-maji-jich/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-22T05:52:00.000Z",
+      "tema": "Zákony a úřady"
+    },
+    {
+      "titulek": "Garáže zdražují nejrychleji ze všech sledovaných nemovitostí. Za deset let vzrostla cena metru o 384 %",
+      "url": "https://zpravy.kurzy.cz/886528-garaze-zdrazuji-nejrychleji-ze-vsech-sledovanych-nemovitosti-za-deset-let-vzrostla-cena-metru-o/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-21T08:39:14.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Pražanů letos opět přibylo. Budou mít tito noví obyvatelé hlavního města kde bydlet?",
+      "url": "https://zpravy.kurzy.cz/886361-prazanu-letos-opet-pribylo-budou-mit-tito-novi-obyvatele-hlavniho-mesta-kde-bydlet/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-18T07:46:51.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "ČNB podle očekávání ponechala základní úrokové sazby beze změny. Hypotéky rozhodnutí příliš neovlivní",
+      "url": "https://zpravy.kurzy.cz/886316-cnb-podle-ocekavani-ponechala-zakladni-urokove-sazby-beze-zmeny-hypoteky-rozhodnuti-prilis/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-17T15:59:51.000Z",
+      "tema": "Hypotéky a sazby"
+    },
+    {
+      "titulek": "ČNB ponechala úrokové sazby na stávající úrovni",
+      "url": "https://www.cnb.cz/cs/cnb-news/tiskove-zpravy/CNB-ponechala-urokove-sazby-na-stavajici-urovni-00060/",
+      "zdroj": "Česká národní banka",
+      "datum": "2026-12-17T13:30:00.000Z",
+      "tema": "Hypotéky a sazby"
+    },
+    {
+      "titulek": "Sekyra Group prodala za více než 1,1 miliardy korun administrativní budovu Na Knížecí Office, která je součástí projektu Smíchov City",
+      "url": "https://www.bydlet.cz/886257-sekyra-group-prodala-za-vice-nez-1-1-miliardy-korun-administrativni-budovu-na-knizeci-office-ktera/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-17T12:57:46.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Jak a proč si ověřit férovost ceny ještě před první prohlídkou",
+      "url": "https://zpravy.kurzy.cz/886249-jak-a-proc-si-overit-ferovost-ceny-jeste-pred-prvni-prohlidkou/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-17T12:38:37.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "GEMO: Hrubá stavba nových univerzitních kolejí Jana Opletala v Ostravě je dokončena",
+      "url": "https://zpravy.kurzy.cz/886231-gemo-hruba-stavba-novych-univerzitnich-koleji-jana-opletala-v-ostrave-je-dokoncena/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-17T11:33:06.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Písnice se proměňuje. Vlastní bydlení v lokalitě s novou perspektivou",
+      "url": "https://www.bydlet.cz/886225-pisnice-se-promenuje-vlastni-bydleni-v-lokalite-s-novou-perspektivou/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-17T11:16:58.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Česká investiční skupina SCF posiluje letos již počtvrté v Polsku, plně ovládla dvě obchodní centra",
+      "url": "https://www.bydlet.cz/886215-ceska-investicni-skupina-scf-posiluje-letos-jiz-poctvrte-v-polsku-plne-ovladla-dve-obchodni-centra/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-17T10:38:27.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "PSN koupila Škodův palác v centru Prahy",
+      "url": "https://zpravy.kurzy.cz/886207-psn-koupila-skoduv-palac-v-centru-prahy/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-17T09:51:17.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "V investicích do komerčních nemovitostí je Česko v regionu druhé za Polskem. Český kapitál sílí i za hranicemi",
+      "url": "https://zpravy.kurzy.cz/886194-v-investicich-do-komercnich-nemovitosti-je-cesko-v-regionu-druhe-za-polskem-cesky-kapital-sili-i/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-17T09:19:07.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "MMR diskutovalo se zástupci bytového sektoru o budoucnosti nájemního bydlení v Česku",
+      "url": "https://mmr.gov.cz/cs/ostatni/web/novinky/mmr-diskutovalo-se-zastupci-bytoveho-sektoru-o-bud",
+      "zdroj": "Ministerstvo pro místní rozvoj",
+      "datum": "2026-12-16T13:55:01.000Z",
+      "tema": "Nájem"
+    },
+    {
+      "titulek": "Kvůli drahému bydlení se v Česku rodí až o 7 000 dětí ročně méně",
+      "url": "https://zpravy.kurzy.cz/886017-kvuli-drahemu-bydleni-se-v-cesku-rodi-az-o-7-000-deti-rocne-mene/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-16T12:25:28.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Daniel Rajský staví luxusní vily v Thajsku. Úřady jsou tam rychlejší a materiály levnější, říká (audio)",
+      "url": "https://zpravy.kurzy.cz/886099-daniel-rajsky-stavi-luxusni-vily-v-thajsku-urady-jsou-tam-rychlejsi-a-materialy-levnejsi-rika/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-16T10:05:00.000Z",
+      "tema": "Zákony a úřady"
+    },
+    {
+      "titulek": "Co přinese rok 2027 na trhu bydlení? Hypotéky zřejmě výrazně nezlevní, ceny nemovitostí dál porostou",
+      "url": "https://zpravy.kurzy.cz/885905-co-prinese-rok-2027-na-trhu-bydleni-hypoteky-zrejme-vyrazne-nezlevni-ceny-nemovitosti-dal-porostou/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-15T15:21:13.000Z",
+      "tema": "Hypotéky a sazby"
+    },
+    {
+      "titulek": "Rodinné domy v Česku zdražily o 3 %. Na Jesenicku ceny vzrostly o 28 %, na Chebsku naopak klesly o 16 %",
+      "url": "https://www.bydlet.cz/885843-rodinne-domy-v-cesku-zdrazily-o-3--na-jesenicku-ceny-vzrostly-o-28--na-chebsku-naopak-klesly-o/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-15T11:39:36.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "V roce 2027 končí fixace hypoték za 530 miliard korun. Rodinám s levným úvěrem může splátka vzrůst o tisíce",
+      "url": "https://www.bydlet.cz/885841-v-roce-2027-konci-fixace-hypotek-za-530-miliard-korun-rodinam-s-levnym-uverem-muze-splatka-vzrust/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-15T11:25:59.000Z",
+      "tema": "Hypotéky a sazby"
+    },
+    {
+      "titulek": "Lipno Vista postaví Metrostav, příprava staveniště začne v prosinci. Ještě před zahájením stavby je rezervováno téměř 15 % bytů z první etapy",
+      "url": "https://www.bydlet.cz/885826-lipno-vista-postavi-metrostav-priprava-staveniste-zacne-v-prosinci-jeste-pred-zahajenim-stavby-je/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-15T10:33:52.000Z",
+      "tema": "Stavba"
+    },
+    {
+      "titulek": "Zájem o hypotéky v listopadu klesl, úroková sazba výrazně zdražila",
+      "url": "https://zpravy.kurzy.cz/885814-zajem-o-hypoteky-v-listopadu-klesl-urokova-sazba-vyrazne-zdrazila/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-15T09:54:23.000Z",
+      "tema": "Hypotéky a sazby"
+    },
+    {
+      "titulek": "Český realitní trh v roce 2027: ekonomika poroste, nové výstavby bude méně a investoři budou více hledět na cenu",
+      "url": "https://zpravy.kurzy.cz/885796-cesky-realitni-trh-v-roce-2027-ekonomika-poroste-nove-vystavby-bude-mene-a-investori-budou-vice/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-15T09:21:42.000Z",
+      "tema": "Stavba"
+    },
+    {
+      "titulek": "Hypoteční trh se zklidňuje (15.12.2026)",
+      "url": "https://zpravy.kurzy.cz/885782-hypotecni-trh-se-zklidnuje-15-12-2026/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-15T08:09:30.000Z",
+      "tema": "Hypotéky a sazby"
+    },
+    {
+      "titulek": "Brněnské centrum Dornych je více než rok před otevřením ze 75 % pronajaté. Nový městský koncept zde otevře Decathlon",
+      "url": "https://www.bydlet.cz/885728-brnenske-centrum-dornych-je-vice-nez-rok-pred-otevrenim-ze-75--pronajate-novy-mestsky-koncept-zde/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-14T14:10:39.000Z",
+      "tema": "Nájem"
+    },
+    {
+      "titulek": "Od prvního vlastního bytu po zázemí pro velkou rodinu. Neocity přináší do Prahy více než 530 nových bytů",
+      "url": "https://www.bydlet.cz/885695-od-prvniho-vlastniho-bytu-po-zazemi-pro-velkou-rodinu-neocity-prinasi-do-prahy-vice-nez-530-novych/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-14T11:39:15.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "MMR uspořádalo konferenci k novele stavebního zákona pro odbornou veřejnost",
+      "url": "https://mmr.gov.cz/cs/ostatni/web/novinky/mmr-usporadalo-konferenci-k-novele-stavebniho-zako",
+      "zdroj": "Ministerstvo pro místní rozvoj",
+      "datum": "2026-12-14T10:16:16.000Z",
+      "tema": "Zákony a úřady"
+    },
+    {
+      "titulek": "Společnost Harden Construction dokončila střechu a fasádu nové průmyslové haly v Mostě. Stavba se přesouvá do vnitřních prostor",
+      "url": "https://zpravy.kurzy.cz/885678-spolecnost-harden-construction-dokoncila-strechu-a-fasadu-nove-prumyslove-haly-v-moste-stavba-se/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-14T09:23:51.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Srbsko po explozi. Bytová nouze. Vánoční design market (audio)",
+      "url": "https://zpravy.kurzy.cz/885623-srbsko-po-explozi-bytova-nouze-vanocni-design-market-audio/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-13T12:21:00.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Ceny některých bytů stagnují, nabídka se rozšiřuje. Je teď dobrá chvíle na koupi bytu? Jak ušetřit statisíce?",
+      "url": "https://zpravy.kurzy.cz/885432-ceny-nekterych-bytu-stagnuji-nabidka-se-rozsiruje-je-ted-dobra-chvile-k-nakupu-bytu-jak-usetrit/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-11T09:10:58.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "ČSOB pomáhá lidem už při výběru nemovitosti. Zdarma nabízí odhad ceny i přehled rizik",
+      "url": "https://zpravy.kurzy.cz/885385-csob-pomaha-lidem-uz-pri-vyberu-nemovitosti-zdarma-nabizi-odhad-ceny-i-prehled-rizik/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-10T15:21:00.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "V Choťánkách u Poděbrad je dokončeno zasíťování poslední etapy pozemků. S přípravou stavby domu lze začít ihned",
+      "url": "https://zpravy.kurzy.cz/885309-v-chotankach-u-podebrad-je-dokonceno-zasitovani-posledni-etapy-pozemku-s-pripravou-stavby-domu-lze/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-10T10:03:35.000Z",
+      "tema": "Stavba"
+    },
+    {
+      "titulek": "Hypotéky poprvé po osmi měsících nepatrně zlevnily, šestiprocentní hranice zatím zůstává nepokořená",
+      "url": "https://zpravy.kurzy.cz/885306-hypoteky-poprve-po-osmi-mesicich-nepatrne-zlevnily-sestiprocentni-hranice-zatim-zustava-nepokorena/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-10T09:53:41.000Z",
+      "tema": "Hypotéky a sazby"
+    },
+    {
+      "titulek": "Indexy spotřebitelských cen - inflace - listopad 2026",
+      "url": "https://csu.gov.cz/rychle-informace/indexy-spotrebitelskych-cen-inflace-listopad-2026",
+      "zdroj": "Český statistický úřad",
+      "datum": "2026-12-10T08:00:00.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Hypotéky poprvé po 8 měsících nepatrně zlevnily, šestiprocentní hranice zatím zůstává nepokořená",
+      "url": "https://zpravy.kurzy.cz/885216-hypoteky-poprve-po-8-mesicich-nepatrne-zlevnily-sestiprocentni-hranice-zatim-zustava-nepokorena/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-09T17:07:19.000Z",
+      "tema": "Hypotéky a sazby"
+    },
+    {
+      "titulek": "V Praze 30 m², v Ostravě 70 m² a v Ústí nad Labem 96 m². Co si dnes koupíte za stejných 5 milionů?",
+      "url": "https://zpravy.kurzy.cz/885133-v-praze-30-m2-v-ostrave-70-m2-a-v-usti-nad-labem-96-m2-co-si-dnes-koupite-za-stejnych-5-milionu/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-09T09:48:03.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Hypotéky v Česku začaly zlevňovat, po osmi měsících zdražování",
+      "url": "https://zpravy.kurzy.cz/885112-hypoteky-v-cesku-zacaly-zlevnovat-po-osmi-mesicich-zdrazovani/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-09T08:11:18.000Z",
+      "tema": "Hypotéky a sazby"
+    },
+    {
+      "titulek": "Maximální výše hypotéky podle příjmu: na jakou hypotéku dosáhnete",
+      "url": "https://zpravy.kurzy.cz/885059-maximalni-vyse-hypoteky-podle-prijmu-na-jakou-hypoteku-dosahnete/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-08T17:13:06.000Z",
+      "tema": "Hypotéky a sazby"
+    },
+    {
+      "titulek": "Skupina Mint prodává pražskou kancelářskou budovu The Square fondům ze skupiny Conseq",
+      "url": "https://zpravy.kurzy.cz/885049-skupina-mint-prodava-prazskou-kancelarskou-budovu-the-square-fondum-ze-skupiny-conseq/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-08T16:13:25.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Luxent rozšiřuje nabídku horských nemovitostí o apartmány v Rokytnici nad Jizerou",
+      "url": "https://zpravy.kurzy.cz/885013-luxent-rozsiruje-nabidku-horskych-nemovitosti-o-apartmany-v-rokytnici-nad-jizerou/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-08T13:51:05.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "MakroMixér s šéfem RE/MAX: Český realitní trh narazil na svůj strop. Co čeká ceny nemovitostí?",
+      "url": "https://zpravy.kurzy.cz/885061-makromixer-s-sefem-re-max-cesky-realitni-trh-narazil-na-svuj-strop-co-ceka-ceny-nemovitosti/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-08T10:42:00.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Jak bydlet v nájmu? ANB připravila praktický videoseriál s ostravskými herci",
+      "url": "https://www.bydlet.cz/884941-jak-bydlet-v-najmu-anb-pripravila-prakticky-videoserial-s-ostravskymi-herci/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-08T08:41:09.000Z",
+      "tema": "Nájem"
+    },
+    {
+      "titulek": "Metr bytu v Praze stojí v nabídce třikrát víc než v Ústí nad Labem. Nájem je ale jen dvakrát vyšší, ukazuje Realitní barometr za listopad",
+      "url": "https://zpravy.kurzy.cz/884792-metr-bytu-v-praze-stoji-v-nabidce-trikrat-vic-nez-v-usti-nad-labem-najem-je-ale-jen-dvakrat-vyssi/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-07T11:42:31.000Z",
+      "tema": "Nájem"
+    },
+    {
+      "titulek": "Dražší metry, menší byty. Celková cena klesá, ale stejně velké bydlení vychází dráž. Za šest milionů získáme v modelu o 21 m² méně než před pěti lety",
+      "url": "https://zpravy.kurzy.cz/884789-drazsi-metry-mensi-byty-celkova-cena-klesa-ale-stejne-velke-bydleni-vychazi-draz-za-sest/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-07T11:13:18.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "České stavebnictví zrychluje růst, bydlení ale hned tak nezlevní. Umělá inteligence připravuje o práci účetní, zedníci jsou naopak stále vzácnější",
+      "url": "https://zpravy.kurzy.cz/884778-ceske-stavebnictvi-zrychluje-rust-bydleni-ale-hned-tak-nezlevni-umela-inteligence-pripravuje-o/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-07T10:33:18.000Z",
+      "tema": "Stavba"
+    },
+    {
+      "titulek": "Kancelářské budovy už nejsou jen pro kanceláře. Čím dál více prostoru získávají kliniky a služby",
+      "url": "https://zpravy.kurzy.cz/884766-kancelarske-budovy-uz-nejsou-jen-pro-kancelare-cim-dal-vice-prostoru-ziskavaji-kliniky-a-sluzby/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-07T09:25:23.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Pražské kanceláře se plní, nová výstavba se posouvá. Nejvyšší nájemné v centru vzrostlo na 32 eur za metr",
+      "url": "https://zpravy.kurzy.cz/884763-prazske-kancelare-se-plni-nova-vystavba-se-posouva-nejvyssi-najemne-v-centru-vzrostlo-na-32-eur/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-07T09:08:05.000Z",
+      "tema": "Nájem"
+    },
+    {
+      "titulek": "Růst stavební produkce v říjnu zrychlil - Stavebnictví - říjen 2026",
+      "url": "https://zpravy.kurzy.cz/884739-rust-stavebni-produkce-v-rijnu-zrychlil-stavebnictvi-rijen-2026/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-07T08:00:00.000Z",
+      "tema": "Stavba"
+    },
+    {
+      "titulek": "Stavebnictví - říjen 2026",
+      "url": "https://csu.gov.cz/rychle-informace/stavebnictvi-rijen-2026",
+      "zdroj": "Český statistický úřad",
+      "datum": "2026-12-07T08:00:00.000Z",
+      "tema": "Stavba"
+    },
+    {
+      "titulek": "Předběžný odhad indexu spotřebitelských cen - listopad 2026",
+      "url": "https://csu.gov.cz/rychle-informace/predbezny-odhad-indexu-spotrebitelskych-cen-listopad-2026",
+      "zdroj": "Český statistický úřad",
+      "datum": "2026-12-04T08:00:00.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Nejdražší byty přitahují o 66 % více zhlédnutí, v nabídce jsou ale dosud o 86 % déle. Co rozhoduje o prodeji luxusních nemovitostí?",
+      "url": "https://zpravy.kurzy.cz/884303-nejdrazsi-byty-pritahuji-o-66--vice-zhlednuti-v-nabidce-jsou-ale-dosud-o-86--dele-co-rozhoduje/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-03T11:13:22.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Sequoia v pražských Roztylech se blíží k úrovni dopravních tepen. Firmám nabídne 33 tisíc m² kanceláří na strategické adrese",
+      "url": "https://www.bydlet.cz/884290-sequoia-v-prazskych-roztylech-se-blizi-k-urovni-dopravnich-tepen-firmam-nabidne-33-tisic-m2/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-03T10:29:53.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Live Nation, 4camping i Obermeyer se stěhují do Pragovky. Zrekonstruovaná industriální budova ve Vysočanech přitahuje firmy i umělce",
+      "url": "https://zpravy.kurzy.cz/884280-live-nation-4camping-i-obermeyer-se-stehuji-do-pragovky-zrekonstruovana-industrialni-budova-ve/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-03T09:59:13.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Nové čtvrti s puncem minulosti. Developeři místo bourání prodávají genius loci",
+      "url": "https://www.bydlet.cz/884115-nove-ctvrti-s-puncem-minulosti-developeri-misto-bourani-prodavaji-genius-loci/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-02T11:30:21.000Z",
+      "tema": "Stavba"
+    },
+    {
+      "titulek": "Nabídka bytů roste, poptávka slábne. Na jeden inzerát připadá o 40 % méně poptávek a zlevňuje téměř každý pátý",
+      "url": "https://zpravy.kurzy.cz/883868-nabidka-bytu-roste-poptavka-slabne-na-jeden-inzerat-pripada-o-40--mene-poptavek-a-zlevnuje-temer/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-01T10:25:31.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Turnov staví 32 městských nájemních bytů",
+      "url": "https://zpravy.kurzy.cz/883997-turnov-stavi-32-mestskych-najemnich-bytu/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-12-01T10:17:00.000Z",
+      "tema": "Nájem"
+    },
+    {
+      "titulek": "V Praze se ve třetím čtvrtletí dokončilo o 63 % více bytů. Co to znamená pro kupující?",
+      "url": "https://zpravy.kurzy.cz/883790-v-praze-se-ve-tretim-ctvrtleti-dokoncilo-o-63--vice-bytu-co-to-znamena-pro-kupujici/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-11-30T15:28:56.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "V Alzheimer centrech už je 26 tisíc Čechů. Počty klientů rychle porostou, kapacity přitom nestačí",
+      "url": "https://zpravy.kurzy.cz/883740-v-alzheimer-centrech-uz-je-26-tisic-cechu-pocty-klientu-rychle-porostou-kapacity-pritom-nestaci/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-11-30T09:02:33.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Moderní průmyslové plochy v Česku přesáhly 14 milionů m², nové haly trh plynule vstřebává",
+      "url": "https://zpravy.kurzy.cz/883735-moderni-prumyslove-plochy-v-cesku-presahly-14-milionu-m2-nove-haly-trh-plynule-vstrebava/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-11-30T08:47:43.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Český realitní trh za 881 miliard korun. Praha drží téměř 40 % hodnoty prodaných bytů, v obrátkovosti vede Karlovarský kraj",
+      "url": "https://zpravy.kurzy.cz/883726-cesky-realitni-trh-za-881-miliard-korun-praha-drzi-temer-40--hodnoty-prodanych-bytu-v/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-11-30T08:25:58.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Ministryně Zuzana Mrázová v Dublinu jednala o dostupném bydlení. Česko představilo FinHub i…",
+      "url": "https://mmr.gov.cz/cs/ostatni/web/novinky/ministryne-zuzana-mrazova-v-dublinu-jednala-o-dost",
+      "zdroj": "Ministerstvo pro místní rozvoj",
+      "datum": "2026-11-30T08:03:22.000Z",
+      "tema": "Zákony a úřady"
+    },
+    {
+      "titulek": "Chudým Čechům spolkne bydlení takřka polovinu příjmů, suverénně nejvíce v rámci V4. Na vině jsou drahé energie, nájmy i dědictví privatizace bytů",
+      "url": "https://zpravy.kurzy.cz/883545-chudym-cechum-spolkne-bydleni-takrka-polovinu-prijmu-suverenne-nejvice-v-ramci-v4-na-vine-jsou/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-11-27T10:25:24.000Z",
+      "tema": "Nájem"
+    },
+    {
+      "titulek": "Pozemky pro bydlení zdražily za deset let o 219 %. Nejrychleji v Pardubickém kraji, nejdražší zůstává Praha",
+      "url": "https://zpravy.kurzy.cz/883524-pozemky-pro-bydleni-zdrazily-za-deset-let-o-219--nejrychleji-v-pardubickem-kraji-nejdrazsi/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-11-27T08:50:56.000Z",
+      "tema": "Stavba"
+    },
+    {
+      "titulek": "Chceš vlastní bydlení? (video)",
+      "url": "https://zpravy.kurzy.cz/883451-chces-vlastni-bydleni-video/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-11-26T16:01:00.000Z",
+      "tema": "Ceny a trh"
+    },
+    {
+      "titulek": "Podmínky ČNB pro hypotéky beze změn",
+      "url": "https://zpravy.kurzy.cz/883325-podminky-cnb-pro-hypoteky-beze-zmen/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-11-26T09:14:29.000Z",
+      "tema": "Hypotéky a sazby"
+    },
+    {
+      "titulek": "ČNB se rozhodla „neškrtit“ poskytování úvěrů a hypoték novými brzdami. Nastavení proticyklické kapitálové rezervy i požadavků na úvěrové ukazatele beze změn",
+      "url": "https://zpravy.kurzy.cz/883303-cnb-se-rozhodla-neskrtit-poskytovani-uveru-a-hypotek-novymi-brzdami-nastaveni-proticyklicke/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-11-26T07:36:42.000Z",
+      "tema": "Hypotéky a sazby"
+    },
+    {
+      "titulek": "Doporučení pro investiční hypotéky zpřehlednilo trh a vedlo ke snížení podstupovaných rizik",
+      "url": "https://zpravy.kurzy.cz/883260-doporuceni-pro-investicni-hypoteky-zprehlednilo-trh-a-vedlo-ke-snizeni-podstupovanych-rizik/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-11-25T20:29:43.000Z",
+      "tema": "Hypotéky a sazby"
+    },
+    {
+      "titulek": "Hypoteční úvěrová aktivita ve třetím čtvrtletí zvolnila",
+      "url": "https://zpravy.kurzy.cz/883259-hypotecni-uverova-aktivita-ve-tretim-ctvrtleti-zvolnila/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-11-25T20:22:50.000Z",
+      "tema": "Hypotéky a sazby"
+    },
+    {
+      "titulek": "ČNB ponechává proticyklickou kapitálovou rezervu i pravidla pro hypotéky beze změny",
+      "url": "https://zpravy.kurzy.cz/883203-cnb-ponechava-proticyklickou-kapitalovou-rezervu-i-pravidla-pro-hypoteky-beze-zmeny/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-11-25T14:00:00.000Z",
+      "tema": "Hypotéky a sazby"
+    },
+    {
+      "titulek": "Novinky z MMR: Novela stavebního zákona vyšla ve Sbírce zákonů a vláda jmenovala předsedu nového…",
+      "url": "https://mmr.gov.cz/cs/ostatni/web/novinky/novinky-z-mmr-novela-stavebniho-zakona-vysla-ve-sb",
+      "zdroj": "Ministerstvo pro místní rozvoj",
+      "datum": "2026-11-23T10:42:44.000Z",
+      "tema": "Zákony a úřady"
+    },
+    {
+      "titulek": "MMR otevírá diskusi o pravidlech nájemního bydlení. Prioritou jsou kauce, vymahatelnost práva a…",
+      "url": "https://mmr.gov.cz/cs/ostatni/web/novinky/mmr-otevira-diskusi-o-pravidlech-najemniho-bydleni",
+      "zdroj": "Ministerstvo pro místní rozvoj",
+      "datum": "2026-11-18T16:53:07.000Z",
+      "tema": "Nájem"
+    },
+    {
+      "titulek": "Zájem o hypotéky zůstává letos nižší než loni, v říjnu banky uzavřely 6154 nových hypoték za 28,6 mld. Kč",
+      "url": "https://zpravy.kurzy.cz/882249-zajem-o-hypoteky-zustava-letos-nizsi-nez-loni-v-rijnu-banky-uzavrely-6154-novych-hypotek-za-28-6/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-11-18T12:34:48.000Z",
+      "tema": "Hypotéky a sazby"
+    },
+    {
+      "titulek": "Banky v říjnu poskytly hypotéky za 37,2 miliardy Kč, meziměsíčně více. Půjčují víc peněz méně lidem",
+      "url": "https://zpravy.kurzy.cz/881869-banky-v-rijnu-poskytly-hypoteky-za-37-2-miliardy-kc-mezimesicne-vice-pujcuji-vic-penez-mene-lidem/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-11-13T14:32:38.000Z",
+      "tema": "Hypotéky a sazby"
+    },
+    {
+      "titulek": "Banky: Objem hypoték podle ČBA hypomonitoru v řijnu klesnul meziročně o 4 % na 37,2 mld. Kč",
+      "url": "https://zpravy.kurzy.cz/881784-banky-objem-hypotek-podle-cba-hypomonitoru-v-rijnu-klesnul-mezirocne-o-4--na-37-2-mld-kc/",
+      "zdroj": "Kurzy.cz",
+      "datum": "2026-11-13T08:38:55.000Z",
+      "tema": "Hypotéky a sazby"
+    }
+  ]
+}

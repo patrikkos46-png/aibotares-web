@@ -1,0 +1,94 @@
+{
+  "zdroje": [
+    {
+      "id": "kurzy-reality",
+      "nazev": "Kurzy.cz",
+      "web": "https://www.kurzy.cz/",
+      "rss": "https://www.kurzy.cz/zpravy/util/forext.dat?type=rss&col=wzReality",
+      "hosty": [
+        "kurzy.cz",
+        "bydlet.cz"
+      ],
+      "filtr": "vse",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/deed.cs",
+      "podminky": "https://www.kurzy.cz/rss/zpravy-podminky-prebirani.htm",
+      "overeno": "2026-12-27"
+    },
+    {
+      "id": "kurzy-hypoteky",
+      "nazev": "Kurzy.cz",
+      "web": "https://www.kurzy.cz/",
+      "rss": "https://www.kurzy.cz/zpravy/util/forext.dat?type=rss&col=wzHypoteky",
+      "hosty": [
+        "kurzy.cz",
+        "bydlet.cz"
+      ],
+      "filtr": "vse",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/deed.cs",
+      "podminky": "https://www.kurzy.cz/rss/zpravy-podminky-prebirani.htm",
+      "overeno": "2026-12-27"
+    },
+    {
+      "id": "tzb-info",
+      "nazev": "TZB-info",
+      "web": "https://www.tzb-info.cz/",
+      "rss": "https://www.tzb-info.cz/rss/clanky-stavba.xml",
+      "hosty": [
+        "tzb-info.cz"
+      ],
+      "filtr": "slova",
+      "licence": "",
+      "licenceUrl": "",
+      "podminky": "https://www.tzb-info.cz/rss-zdroje-portalu-tzb-info",
+      "overeno": "2026-12-27"
+    },
+    {
+      "id": "cnb",
+      "nazev": "Česká národní banka",
+      "web": "https://www.cnb.cz/",
+      "rss": "https://www.cnb.cz/cs/.content/rss-feed/rss-feed_tz.rss",
+      "hosty": [
+        "cnb.cz"
+      ],
+      "filtr": "slova",
+      "licence": "",
+      "licenceUrl": "",
+      "podminky": "https://www.cnb.cz/cs/ochrana-osobnich-udaju-a-pravni-ujednani/podminky-uzivani-internetovych-stranek-cnb/",
+      "overeno": "2026-12-27"
+    },
+    {
+      "id": "csu",
+      "nazev": "Český statistický úřad",
+      "web": "https://csu.gov.cz/",
+      "rss": "https://csu.gov.cz/rss/aktuality?webKod=statistika,produkty,rychle-informace&jazyk=CS",
+      "hosty": [
+        "csu.gov.cz"
+      ],
+      "filtr": "slova",
+      "licence": "",
+      "licenceUrl": "",
+      "podminky": "https://csu.gov.cz/podminky_pro_vyuzivani_a_dalsi_zverejnovani_statistickych_udaju_csu",
+      "overeno": "2026-12-27"
+    },
+    {
+      "id": "mmr",
+      "nazev": "Ministerstvo pro místní rozvoj",
+      "web": "https://mmr.gov.cz/",
+      "rss": "https://mmr.gov.cz/cs/ostatni/web/rss?rss=Novinky",
+      "hosty": [
+        "mmr.gov.cz"
+      ],
+      "filtr": "slova",
+      "licence": "",
+      "licenceUrl": "",
+      "podminky": "https://mmr.gov.cz/cs/ostatni/web/rss",
+      "overeno": "2026-12-27"
+    }
+  ],
+  "skryte": [],
+  "rucne": [],
+  "maxDni": 45,
+  "maxClanku": 120
+}

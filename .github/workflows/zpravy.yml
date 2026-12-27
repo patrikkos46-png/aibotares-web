@@ -1,0 +1,55 @@
+name: Aktualizovat realitní zprávy
+
+on:
+  schedule:
+    - cron: "17 4,8,12,16 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: zpravy-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  aktualizovat:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Načíst web
+        uses: actions/checkout@v4
+
+      - name: Připravit Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Sestavit Realitní zprávy
+        run: node zpravy/sestav.mjs
+
+      - name: Zjistit změny
+        id: zmeny
+        shell: bash
+        run: |
+          if git diff --quiet -- zpravy.html zpravy/clanky.json && [ -z "$(git ls-files --others --exclude-standard -- zpravy.html zpravy/clanky.json)" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Odeslat změny
+        if: steps.zmeny.outputs.changed == 'true'
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- zpravy.html zpravy/clanky.json
+          git commit -m "Aktualizovat realitní zprávy"
+          git push
+
+      - name: Spustit sestavení GitHub Pages
+        if: steps.zmeny.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"

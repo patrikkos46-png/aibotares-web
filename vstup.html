@@ -206,7 +206,7 @@ footer a:hover{color:var(--ink)}
 .t.rv.in:hover{transform:translateY(-4px);transition-delay:0s}
 
 @media (max-width:900px){
-  nav .l:not(.mk){display:none}
+  nav .l:not(.mk):not(.zpravy){display:none}
   nav{padding-left:12px;gap:4px}.brand{margin-right:4px;font-size:15px;flex:none}nav .btn{padding:0 14px;font-size:14px}
   .hero-grid,.how,.dark .top,.end,.who{grid-template-columns:1fr}
   .how .stick{position:static}
@@ -365,10 +365,11 @@ nav .btn.o{min-height:44px;padding:0 18px;border-color:#d9d2ff;background:#fff}
  nav .btn{padding:0 14px;font-size:14px;min-height:42px}
  nav .l.mk{padding:0 6px;font-size:13px}
  nav .btn,nav .btn.o{padding:0 11px;font-size:13px}
+ nav .l.zpravy{min-width:44px;padding:0 5px;font-size:12px}
  .join{padding:20px 16px;margin:0 8px}.card-f{padding:20px 16px}
  .phone-field{grid-template-columns:108px minmax(0,1fr)}
 }
-@media (max-width:365px){nav{gap:2px;padding-left:8px}nav .l.mk{padding:0 2px;font-size:12px}nav .btn,nav .btn.o{padding:0 6px;font-size:12px}}
+@media (max-width:420px){nav{gap:0;padding-left:8px}nav .l.mk{padding:0 1px;font-size:12px}nav .l.zpravy{min-width:44px;padding:0 1px;font-size:11px}nav .btn,nav .btn.o{padding:0 4px;font-size:12px}}
 
 
 /* feature catalogue */
@@ -423,13 +424,15 @@ nav .btn.o{min-height:44px;padding:0 18px;border-color:#d9d2ff;background:#fff}
 .ux-top .big h3{font-size:clamp(19px,1.6vw,24px)}
 .ux-note{margin:20px 0 0;color:var(--mut);font-size:13px}
 @media (max-width:640px){.ux-bot{grid-template-columns:1fr 1fr}.ux-top .m{aspect-ratio:16/10}}
+@media (max-width:350px){nav .l.zpravy{display:none}}
+@media (min-width:901px) and (max-width:970px){nav{gap:3px;padding-left:12px}nav .l{padding:0 8px;font-size:13px}nav .btn,nav .btn.o{padding:0 12px;font-size:13px}}
 </style>
 </head>
 <body>
 
 <nav aria-label="Hlavní">
  <a class="brand" href="index.html"><img src="logo.svg" alt="">AI Bot Ares</a>
- <a class="l" href="#ares1">Jak to funguje</a><a class="l" href="#funkce">Funkce</a><a class="l" href="#ukazky">Ukázky</a><a class="l" href="#pro-koho">Pro koho</a><a class="l mk" href="https://app.aibotares.cz/market">OFF MARKET</a>
+ <a class="l" href="#ares1">Jak to funguje</a><a class="l" href="#funkce">Funkce</a><a class="l" href="#ukazky">Ukázky</a><a class="l zpravy" href="zpravy.html">Zprávy</a><a class="l" href="#pro-koho">Pro koho</a><a class="l mk" href="https://app.aibotares.cz/market">OFF MARKET</a>
  <button class="btn o" type="button" id="openLogin">Přihlásit se</button>
  <a class="btn k" href="#registrace">Registrace</a>
 </nav>
@@ -611,8 +614,9 @@ nav .btn.o{min-height:44px;padding:0 18px;border-color:#d9d2ff;background:#fff}
  </div>
 </div></section>
 
-<footer><div class="wrap">
+<footer id="kontakt"><div class="wrap">
  <a class="brand" href="index.html" style="color:var(--ink)"><img src="logo.svg" alt="">AI Bot Ares</a>
+ <a href="zpravy.html">Realitní zprávy</a>
  <a href="mailto:patrikkos46@gmail.com">patrikkos46@gmail.com</a>
  <span class="legal"><a href="zasady-ochrany-osobnich-udaju.html">Ochrana osobních údajů</a> · <a href="obchodni-podminky.html">Obchodní podmínky</a></span>
  <span>© 2026 aibotares.cz</span>
